@@ -1,0 +1,6 @@
+# Keep the big binaries byte-identical on every platform (no EOL conversion)
+*.swf binary
+*.exe binary
+*.dll binary
+*.png binary
+*.zip binary
