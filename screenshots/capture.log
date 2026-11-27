@@ -1,0 +1,15 @@
+[2026-11-27 00:28:56] Launching D:\a\GTEST\GTEST\GL2_Mod_PC\GL2.exe
+[2026-11-27 00:28:56] Started PID 7500
+[2026-11-27 00:28:58] Main window appeared: handle=131426 title='Gacha Life 2'
+[2026-11-27 00:29:18] Saved D:\a\GTEST\GTEST\screenshots\start-screen-020s.png (desktop 1024x768)
+[2026-11-27 00:29:18]   state: exited=False title='Gacha Life 2'
+[2026-11-27 00:29:43] Saved D:\a\GTEST\GTEST\screenshots\start-screen-045s.png (desktop 1024x768)
+[2026-11-27 00:29:43]   state: exited=False title='Gacha Life 2'
+[2026-11-27 00:30:13] Saved D:\a\GTEST\GTEST\screenshots\start-screen-075s.png (desktop 1024x768)
+[2026-11-27 00:30:13]   state: exited=False title='Gacha Life 2'
+[2026-11-27 00:30:48] Saved D:\a\GTEST\GTEST\screenshots\start-screen-110s.png (desktop 1024x768)
+[2026-11-27 00:30:48]   state: exited=False title='Gacha Life 2'
+[2026-11-27 00:30:48] Window: 'Gacha Life 2' [GL2]
+[2026-11-27 00:30:48] Window: 'C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent' [WindowsTerminal]
+[2026-11-27 00:30:48] Canonical start-screen.png <= start-screen-110s.png
+[2026-11-27 00:30:48] Stopped GL2
